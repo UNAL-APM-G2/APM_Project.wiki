@@ -5,4 +5,4 @@
 * William Andrés Castillo Bautista.
 * Felipe Rojas Arredondo.     
  
-
+Esta wiki servirá como Bitácora de los avances y reuniones que se hagan para el desarrollo del proyecto.
