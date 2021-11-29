@@ -1,4 +1,4 @@
-# JAF Automation
+# Fast Fruits
 ## Automatización de procesos de manufactura - Universidad Nacional de Colombia 
 * Juan Santiago Bosiga Jiménez.
 * Juan Sebastián Mojica Valentin.
